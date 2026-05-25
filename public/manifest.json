@@ -1,0 +1,24 @@
+{
+  "short_name": "Mes Comptes",
+  "name": "Mes Comptes — Jeanine",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1a4fa3",
+  "background_color": "#1a4fa3",
+  "description": "Le cahier de comptes de Jeanine"
+}
